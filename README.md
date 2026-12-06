@@ -33,4 +33,4 @@ At **BRR Media**, I build investor-relations portals, live results webcasts, and
 
 ### Links
 
-[iamjishan.com](https://iamjishan.com) · [LinkedIn](https://www.linkedin.com/in/jishan97) · [YouTube](https://www.youtube.com/@BuildWithJishan) · [Instagram](https://www.instagram.com/iam.jishan.97)
+[iamjishan.com](https://iamjishan.com) · [LinkedIn](https://www.linkedin.com/in/jishan97) · [X](https://x.com/buildWithJishan) · [YouTube](https://www.youtube.com/@BuildWithJishan) · [Instagram](https://www.instagram.com/iam.jishan.97)
