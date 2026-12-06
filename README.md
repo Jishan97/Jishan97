@@ -1,74 +1,36 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/full-stack–dev–🚀-blue?style=for-the-badge" alt="Full Stack Dev" />
-  <img src="https://img.shields.io/badge/MERN–Stack–⚛️💧🍃-green?style=for-the-badge" alt="MERN Stack" />
-</p>
+# Jishan Shaikh
 
-# 👋 Hey, I'm Jishan
+**Full-stack engineer in London building web platforms by day and on-device Mac apps after hours.**
 
-**Full Stack Engineer | MERN Stack | AI & Cloud**
+At **BRR Media**, I build investor-relations portals, live results webcasts, and analytics. Outside work I ship small, privacy-first tools, most recently **AirControl**.
 
-I build scalable web applications, intelligent APIs, and modern user interfaces. My work focuses on creating production-ready systems that combine strong backend architecture, responsive frontend experiences, and AI-driven functionality.
+### Things I've shipped
 
----
+<table>
+  <tr>
+    <td width="72" align="center" valign="middle">
+      <a href="https://aircontrol.tinychaos.lol">
+        <img src="https://raw.githubusercontent.com/Jishan97/aircontrol/main/assets/icon.png" width="52" height="52" alt="AirControl icon" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Jishan97/aircontrol">AirControl</a></strong>: control your Mac's cursor with hand gestures through the built-in webcam. Free, MIT-licensed, and runs entirely on-device with Apple Vision. No accounts, no analytics. <em>macOS 26+, Apple Silicon.</em><br />
+      <a href="https://aircontrol.tinychaos.lol">Website</a> · <a href="https://github.com/Jishan97/aircontrol">Repo</a> · <a href="https://github.com/Jishan97/aircontrol/releases/latest/download/AirControl.dmg">Download .dmg</a>
+    </td>
+  </tr>
+</table>
 
-## 🚀 About Me
+**[Errand](https://github.com/Jishan97/errand-hackathon-day)**: a phone-based assistant that connects signed Sentry error alerts to prepared, tested draft PRs and calls you with the update. Built for the DevDay Exchange London hackathon (Nov 2026).<br />
+[Site](https://errand-hackathon-day.vercel.app) · [Repo](https://github.com/Jishan97/errand-hackathon-day)
 
-* Full Stack Engineer specializing in **MERN stack development**
-* Experienced in integrating **AI models such as OpenAI and Google Gemini** into real-world applications
-* Building and deploying scalable services on **AWS**
-* Strong interest in **Web3 technologies and decentralized applications**
-* Focused on **clean architecture, maintainable code, and high-performance systems**
+### Building now
 
----
+**tinychaos**: honest reviews of apps, based on real measurements. Every app adds a little chaos to your device; tinychaos installs each one and measures how much: what it can access, what it connects to, and how much memory and battery it uses. Launching soon.
 
-## 🛠 Tech Stack
+### What I work with
 
-### Frontend
+**Swift & SwiftUI** (macOS) · **TypeScript, React & Next.js** · **Node.js & Express** · **AWS** · **OpenAI & Gemini APIs**
 
-React • Next.js • JavaScript • TypeScript • HTML • CSS
+### Links
 
-### Backend
-
-Node.js • Express • REST APIs • MongoDB • API architecture
-
-### AI Integration
-
-OpenAI API • Google Gemini • AI-powered automation • LLM-driven features
-
-### Blockchain
-
-Solidity • Web3.js • Ethereum • Smart Contracts
-
-### Cloud & DevOps
-
-AWS • Docker • CI/CD • Production deployment
-
----
-
-## 🔥 What I Build
-
-* Scalable backend services and APIs
-* Full-stack SaaS platforms
-* AI-powered web applications
-* Web3 / blockchain based applications
-* Cloud-deployed production systems
-
----
-
-## 🎯 Engineering Principles
-
-* Write **clean, maintainable code**
-* Build **scalable systems**
-* Deliver **efficient and reliable products**
-
----
-
-## 📫 Connect
-
-GitHub: https://github.com/Jishan97
-LinkedIn: https://www.linkedin.com/in/jishan97
-
----
-
-⭐ **Clean code. Scalable systems. Real-world impact.**
-
+[iamjishan.com](https://iamjishan.com) · [LinkedIn](https://www.linkedin.com/in/jishan97) · [YouTube](https://www.youtube.com/@BuildWithJishan) · [Instagram](https://www.instagram.com/iam.jishan.97)
