@@ -1,4 +1,4 @@
-# Jishan Shaikh
+# Jishan 
 
 **Full-stack engineer in London building web platforms by day and on-device Mac apps after hours.**
 
